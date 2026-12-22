@@ -2,7 +2,7 @@
 title = '写给 2026 年的你'
 date = 2026-12-22T22:00:00+08:00
 toc = true
-tags = [GPT]
+tags = ["ChatGPT"]
 +++
 
 **写给 2026 年的你**
